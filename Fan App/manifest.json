@@ -1,6 +1,6 @@
 {
-  "name": "BASE Creator",
-  "short_name": "BASE",
+  "name": "Tucan",
+  "short_name": "Tucan",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#000000",
