@@ -12,8 +12,8 @@
   "heroMedia": {
     "enabled": true,
     "type": "image",
-    "url": "./media/hero-image-1798681562776.png",
-    "animation": "float"
+    "url": "./media/hero-image-1798747345620.png",
+    "animation": "spin"
   },
   "chime": {
     "enabled": true,
