@@ -27,10 +27,10 @@
     "url": ""
   },
   "live": {
-    "enabled": false,
-    "status": "offline",
-    "watch_url": "",
-    "description": ""
+    "enabled": true,
+    "status": "live",
+    "watch_url": "https://tunein.com/embed/player/s209909/",
+    "description": "Glockawear Radio 24/7"
   },
   "links": [],
   "mediaGateway": {
