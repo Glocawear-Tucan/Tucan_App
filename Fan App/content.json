@@ -12,7 +12,7 @@
   "heroMedia": {
     "enabled": true,
     "type": "image",
-    "url": "./media/hero-image-1783820062284.png",
+    "url": "./media/hero-image-1798681562776.png",
     "animation": "float"
   },
   "chime": {
@@ -20,7 +20,7 @@
     "url": "",
     "volume": 0.65
   },
-  "pillColor": "#000000",
+  "pillColor": "#e32400",
   "innerSurface": {
     "style": "default",
     "color": "",
