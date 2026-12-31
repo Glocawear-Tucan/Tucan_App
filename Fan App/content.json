@@ -52,13 +52,13 @@
   },
   "supporters": [],
   "community": {
-    "enabled": false,
+    "enabled": true,
     "provider": "custom",
-    "name": "",
-    "icon": "",
+    "name": "On the Air Chat",
+    "icon": "./media/community-icon-1798744015728.png",
     "buttonText": "Enter Community",
     "url": "",
-    "embed": ""
+    "embed": "https://organizations.minnit.chat/953605410881771/c/Main?embed"
   },
   "analytics": {
     "enabled": false,
