@@ -43,10 +43,13 @@
       }
     ],
     "presentation": {
-      "style": "default",
+      "style": "image",
       "color": "#050505",
-      "url": "",
-      "animation": "none"
+      "url": "./media/media-card-image-1798745568678.gif",
+      "animation": "float",
+      "image": "./media/media-card-image-1798745568678.gif",
+      "wallpaper": "./media/media-card-image-1798745568678.gif",
+      "backgroundImage": "./media/media-card-image-1798745568678.gif"
     },
     "externalMedia": []
   },
