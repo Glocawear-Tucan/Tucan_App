@@ -20,10 +20,10 @@
     "url": "./media/chime-1798681869356.mp3",
     "volume": 0.65
   },
-  "pillColor": "#000000",
+  "pillColor": "#e32400",
   "innerSurface": {
-    "style": "default",
-    "color": "",
+    "style": "color",
+    "color": "#050505",
     "url": ""
   },
   "live": {
